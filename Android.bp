@@ -60,6 +60,7 @@ java_library {
         "//art:__subpackages__",
         "//libcore",
         "//packages/modules/ArtPrebuilt",
+        "//frameworks/base/ravenwood",
     ],
     apex_available: [
         "com.android.art",
